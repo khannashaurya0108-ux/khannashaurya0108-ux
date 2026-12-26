@@ -1,3 +1,5 @@
+![Shaurya's trainer card featuring Mewtwo](trainer-dex-v2.svg)
+
 <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="80" alt="Animated Pikachu">
 
 # Hi, I'm Shaurya
