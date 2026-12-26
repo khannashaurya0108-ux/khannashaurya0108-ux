@@ -1,16 +1,15 @@
-## Hi there 👋
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="80" alt="Animated Pikachu">
 
-<!--
-**khannashaurya0108-ux/khannashaurya0108-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shaurya
 
-Here are some ideas to get you started:
+**Software · Security · AI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+RVCE student exploring ideas through code, prototypes and collaboration.
+
+### Selected work
+- [Study-Twin](https://github.com/khannashaurya0108-ux/Study-Twin) — wearable cognitive-load monitoring prototype.
+- [Hydro-Equity Engine](https://github.com/Prabhav-020108/HYDRO-EQUITY-ENGINE_SMC) — team project for hydraulic governance.
+### Toolkit
+Python · JavaScript · TypeScript · React · Node.js · Git
+
+Leveling up one project at a time.
